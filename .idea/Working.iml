@@ -3,15 +3,14 @@
   <component name="NewModuleRootManager">
     <content url="file://$MODULE_DIR$">
       <excludeFolder url="file://$MODULE_DIR$/Section-3-Control_Flow/venv" />
+      <excludeFolder url="file://$MODULE_DIR$/Section-4-Inbuilt_Data_Structures/venv" />
     </content>
-    <orderEntry type="jdk" jdkName="D:\CWD\AI-ML\Working\Section-3-Control_Flow\venv" jdkType="Python SDK" />
+    <orderEntry type="jdk" jdkName="D:\CWD\AI-ML\Working\Section-4-Inbuilt_Data_Structures\venv" jdkType="Python SDK" />
     <orderEntry type="sourceFolder" forTests="false" />
   </component>
-  <component name="PackageRequirementsSettings" />
   <component name="PyDocumentationSettings">
     <option name="format" value="PLAIN" />
   </component>
-  <component name="ReSTService" />
   <component name="TestRunnerService">
     <option name="PROJECT_TEST_RUNNER" value="py.test" />
   </component>
